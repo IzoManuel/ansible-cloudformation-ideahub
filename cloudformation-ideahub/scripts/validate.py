@@ -20,6 +20,6 @@ def validate_template(template_file):
 if __name__ == "__main__":
     # Adjust path to be relative to the script location
     script_dir = os.path.dirname(os.path.abspath(__file__))
-    template_file = os.path.join(script_dir, '../templates/ec2-instance.yml')
+    template_file = os.path.join(script_dir, '../templates/ideahub-api.yml')
 
     validate_template(template_file)
